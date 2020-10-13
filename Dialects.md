@@ -41,5 +41,32 @@ IGraph support is currently rudimentary, with further development pending convin
 |--------|---------|-------|
 | `vs` | ✅
 | `es` | ✅
-| `add_edges` |⚠️| Return values additionally contain backend-specific metadata. |
-| `add_node` |⚠️ | Return values additionally contain backend-specific metadata. |
+| `add_edges` |🤔| Return values additionally contain backend-specific metadata. |
+| `add_node` |🤔 | Return values additionally contain backend-specific metadata. |
+
+## Networkit
+
+For more details and documentation on this API, see [the networkit docs](https://networkit.github.io/dev-docs/python_api/graph.html).
+
+| Method | Support | Notes |
+|--------|---------|-------|
+| `addNode` | ✅ | | 
+| `addEdge` | ✅ | | 
+| `nodes` | ✅ | | 
+| `iterNodes` | ✅ | | 
+| `edges` | ✅ | | 
+| `iterEdges` | ✅ | | 
+| `hasEdge` | ✅ | | 
+| `addNodes` | ✅ | | 
+| `hasNode` | ✅ | | 
+| `degree` | ✅ | | 
+| `degreeIn` | ✅ | | 
+| `degreeOut` | ✅ | | 
+| `density` | ✅ | | 
+| `numberOfNodes` | ✅ | | 
+| `numberOfEdges` | ✅ | | 
+| `removeEdge` | 🤔 | | 
+| `removeNode` | 🤔 | | 
+| `append` | 🤔 | | 
+| `copyNodes` | 🤔 | | 
+| `BFSEdgesFrom` | 🤔 | | 
