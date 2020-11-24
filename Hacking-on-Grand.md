@@ -8,7 +8,7 @@ Before submitting a PR, please make sure all tests pass.
 
 You can run all tests with the simple command `pytest`.
 
-You can omit specific backends from running by passing the environment variable corresponding to that backend ([PR #4](https://github.com/aplbrain/grand/pull/4):
+You can omit specific backends from running by passing the environment variable corresponding to that backend ([PR #4](https://github.com/aplbrain/grand/pull/4)):
 
 ```shell
 TEST_SQLBACKEND=0 pytest
