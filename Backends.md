@@ -48,6 +48,27 @@ Manipulating or creating a graph using other library dialects, and then ejecting
 No native metadata support, so there is some overhead when generating edges and nodes in order to index them in a separate datastore.
 
 
+## IGraphBackend
+
+```python
+import grand
+from grand.backends.igraph import IGraphBackend
+
+grand.Graph(backend=IGraphBackend())
+```
+
+This backend uses the [igraph-python library](https://igraph.org/python/) as a basis for a graph.
+
+### Best For:
+
+Manipulating or creating a graph using other library dialects, and then ejecting the backend graph to run high-speed, performant graph algorithms.
+
+### Warnings
+
+Note that metadata and named-node support in IGraph is not perfect, and you may encounter bizarre behavior if many of your nodes have the same names. There is a slight overhead for indexing operations on named nodes.
+
+
+
 ## SQLBackend
 
 ```python
