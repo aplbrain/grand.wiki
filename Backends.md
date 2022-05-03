@@ -28,6 +28,25 @@ This is most relevant for performance benchmarking and feature-consistency check
 
 None
 
+## DataFrameBackend
+
+```python
+import grand
+from grand.backends import DataFrameBackend
+
+grand.Graph(backend=DataFrameBackend())
+```
+
+Data operations are performed on pandas-like dataframes.
+
+### Best For:
+
+Because the data never leave dataframe format, you can use dask.dataframes or modin.pandas.dataframes in order to improve distributed computing capabilities.
+
+### Warnings:
+
+None
+
 ## NetworkitBackend
 
 ```python
