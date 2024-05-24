@@ -6,7 +6,7 @@ The most obvious way to illustrate this is with an example. Here, we create a ne
 import grand
 from grand.backends import SQLBackend
 
-G = grand.Graph(backend=SQLBackend("sqlite:///demo.db"))
+G = grand.Graph(backend=SQLBackend(db_url="sqlite:///my-file.db"))
 
 G.nx.add_edge("foo", "bar")
 ```
